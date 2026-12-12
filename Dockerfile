@@ -1,4 +1,4 @@
-FROM aquasec/trivy:0.69.3 as SECURITY_SCANNER
+FROM aquasec/trivy:0.77.0 as SECURITY_SCANNER
 
 FROM golang:alpine3.22 as TERRAFORM_DOCS
 
